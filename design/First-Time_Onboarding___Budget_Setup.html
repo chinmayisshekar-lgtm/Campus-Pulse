@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>CampusPulse</title><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-on-surface":"#eaf1ff","on-secondary-fixed-variant":"#005049","on-secondary-container":"#006f66","surface-container-lowest":"#ffffff","primary-container":"#4f46e5","tertiary-container":"#885500","error":"#ba1a1a","primary-fixed-dim":"#c3c0ff","secondary-container":"#86f2e4","on-primary":"#ffffff","on-primary-fixed":"#0f0069","inverse-surface":"#233144","primary":"#3525cd","on-background":"#0d1c2e","error-container":"#ffdad6","inverse-primary":"#c3c0ff","outline-variant":"#c7c4d8","surface-variant":"#d5e3fc","surface-container":"#e6eeff","surface-container-low":"#eff4ff","on-tertiary-container":"#ffd4a4","secondary-fixed-dim":"#6bd8cb","on-secondary-fixed":"#00201d","tertiary":"#684000","background":"#f8f9ff","surface-tint":"#4d44e3","tertiary-fixed":"#ffddb8","on-tertiary":"#ffffff","on-tertiary-fixed-variant":"#653e00","tertiary-fixed-dim":"#ffb95f","on-error":"#ffffff","surface-bright":"#f8f9ff","surface-dim":"#ccdbf3","on-secondary":"#ffffff","on-surface-variant":"#464555","secondary-fixed":"#89f5e7","on-primary-container":"#dad7ff","on-primary-fixed-variant":"#3323cc","on-error-container":"#93000a","surface-container-highest":"#d5e3fc","secondary":"#006a61","surface-container-high":"#dce9ff","on-surface":"#0d1c2e","primary-fixed":"#e2dfff","outline":"#777587","surface":"#f8f9ff","on-tertiary-fixed":"#2a1700"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.25rem","margin-tablet":"2rem","space-xs":"0.25rem","margin":"1rem","gutter-desktop":"1.5rem","margin-desktop":"3rem","space-lg":"1.5rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2.5rem"},"fontFamily":{"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"body-lg":["Inter"],"display-lg":["Plus Jakarta Sans"],"currency-display":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"body-sm":["Inter"],"body-md":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-md":["1.25rem",{"lineHeight":"1.75rem","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["2rem",{"lineHeight":"2.5rem","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.02em","fontWeight":"600"}],"body-lg":["1rem",{"lineHeight":"1.5rem","fontWeight":"400"}],"display-lg":["2.5rem",{"lineHeight":"3rem","letterSpacing":"-0.03em","fontWeight":"800"}],"currency-display":["2.25rem",{"lineHeight":"2.5rem","letterSpacing":"-0.02em","fontWeight":"800"}],"display-lg-mobile":["1.875rem",{"lineHeight":"2.25rem","letterSpacing":"-0.02em","fontWeight":"800"}],"body-sm":["0.75rem",{"lineHeight":"1.125rem","fontWeight":"400"}],"body-md":["0.875rem",{"lineHeight":"1.375rem","fontWeight":"400"}],"headline-lg-mobile":["1.5rem",{"lineHeight":"2rem","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["1.125rem",{"lineHeight":"1.5rem","fontWeight":"600"}],"label-lg":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-gutter lg:px-gutter-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="dashboard" href="#"><img alt="CampusPulse Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3hqyEFmj9F3DTGG_S1i4CajSVQtMsBi7Q-gXetFkwAd4st_iG3WmKxefV_dLV9jsr7SldqFrmyusHoZEjmEyPqhxJ4qomZN3JFUpL1RvQX5Hq73mZakkq_gNNRLtaRrfTQmpq8hRBUGfx5d5pE5mlwF8TGQHno_vo9uckwmihMu5PkQTzS0yThlFCRSCBLABtBYyTc_5W7OsTxzj3EVIkN2ZUtY_QJAYUaiVOsU8"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight">CampusPulse</span></a><span class="hidden xl:inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md"><span class="w-2 h-2 rounded-full bg-secondary"></span>Hosteler (Karakoram)</span></div><nav class="hidden md:flex items-center gap-space-xs p-1 bg-surface-container-low rounded-xl" data-active-classes="bg-primary-container text-on-primary font-label-lg rounded-lg shadow-sm"><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded-lg transition-colors" data-path="dashboard" href="#">Dashboard</a><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-primary-container text-on-primary font-label-lg rounded-lg shadow-sm" data-path="monthly-budget-setup" href="#">Monthly Budget Setup</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high rounded-lg transition-colors" data-path="expense-log-insights" href="#">Expense Log &amp; Insights</a></nav><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span></span>Pulse: On Budget</div><button class="flex items-center gap-space-xs bg-primary text-on-primary font-label-lg text-label-lg px-space-md py-2 rounded-lg hover:bg-primary-container transition-all active:scale-95 shadow-[0_2px_8px_rgba(79,70,229,0.25)]" type="button"><span class="material-symbols-outlined text-lg">add</span><span class="hidden sm:inline">Log Expense</span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="text-right hidden lg:block"><p class="font-label-md text-label-md text-on-surface leading-tight">Rohan S.</p><p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">IIT Delhi</p></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-fixed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-6_utJp7DewtUZkoZmqxzs4ys-r58Yq1DpyaRTc9g-elMF217hM61ryjILx0Jh0qOgadgq7eUYWUavnwr3dX4L_K_LWKB8lTyXe1G6_ZgxMP0g7qYjTg3PgvO2tOTLBo38Ew886YjZ75761YlbQwrj5Tc-WKtB1rWZyxudMkZYZ2o5qhN4TqqmCg2Hfrr8XT2TLNmXqyleQ3SK_Hyqu59JNGWre7LvdQKiHOBHUg"/></div></div></div></header><main class="w-full pt-20 bg-surface flex-1"><div class="flex flex-col w-full">
+<div class="max-w-7xl mx-auto w-full px-gutter lg:px-gutter-desktop py-space-md lg:py-space-xl space-y-space-xl">
+<!-- Top Stepper / Progress Rail -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md lg:p-space-lg shadow-sm">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md mb-space-md">
+<div>
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider inline-flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+            Profile Calibration
+          </span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mt-1">Configure Your Student Financial Engine</h1>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-1.5 rounded-full">
+<span class="material-symbols-outlined text-primary text-base">bolt</span>
+<span class="font-label-md text-label-md text-on-surface">Step 3 of 3 • Ready to Activate</span>
+</div>
+</div>
+<!-- Linear Track Steps -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="flex items-center gap-3 p-space-sm rounded-lg bg-surface-container-low transition-all">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-md text-label-md shrink-0">
+<span class="material-symbols-outlined text-sm font-bold">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-secondary font-semibold">Step 1: Campus Identity</p>
+<p class="font-body-sm text-body-sm text-on-surface truncate">Hosteler Mode active</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-space-sm rounded-lg bg-surface-container-low transition-all">
+<div class="w-8 h-8 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-label-md text-label-md shrink-0">
+<span class="material-symbols-outlined text-sm font-bold">check</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-secondary font-semibold">Step 2: Allowance Baseline</p>
+<p class="font-body-sm text-body-sm text-on-surface truncate">₹12,000 / month declared</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-space-sm rounded-lg bg-primary text-on-primary shadow-sm transition-all">
+<div class="w-8 h-8 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-label-md text-label-md shrink-0">
+            3
+          </div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-on-primary font-semibold">Step 3: 6-Core Allocation</p>
+<p class="font-body-sm text-body-sm text-primary-fixed truncate">100% Balanced with ₹0 left</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Setup Stage Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Living Mode Selection & Allowance Settings -->
+<div class="lg:col-span-4 space-y-space-lg">
+<!-- Step 1: Residence Card Select -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Step 01</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Living Reality</h2>
+</div>
+<span class="material-symbols-outlined text-primary text-2xl">home_pin</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your category weights adapt automatically based on where your bed is.</p>
+<div class="space-y-space-sm" id="living-mode-group">
+<!-- Day Scholar Option -->
+<button class="w-full text-left p-space-md rounded-xl bg-surface-container-low transition-all hover:bg-surface-container flex items-start gap-3" id="btn-mode-dayscholar" onclick="setMode('dayscholar')" type="button">
+<div class="p-2 rounded-lg bg-surface-container-highest text-on-surface mt-0.5">
+<span class="material-symbols-outlined text-lg">directions_bus</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-sm font-semibold text-on-surface">Day Scholar</span>
+<span class="w-3.5 h-3.5 rounded-full bg-surface-container-highest" id="dot-dayscholar"></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Commuter heavy, home meals, high metro/fuel &amp; external chai points.</p>
+</div>
+</button>
+<!-- Hosteler Option (Selected Default) -->
+<button class="w-full text-left p-space-md rounded-xl bg-surface-container-high transition-all flex items-start gap-3 relative shadow-sm" id="btn-mode-hosteler" onclick="setMode('hosteler')" type="button">
+<div class="p-2 rounded-lg bg-secondary text-on-secondary mt-0.5">
+<span class="material-symbols-outlined text-lg">apartment</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-sm font-semibold text-on-surface">Hosteler</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-[10px] px-1.5 py-0.2 rounded-full font-bold">SELECTED</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-xl" id="dot-hosteler">check_circle</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Night canteen bills, mess top-ups, weekend laundry &amp; group treats.</p>
+</div>
+</button>
+</div>
+</div>
+<!-- Step 2: Allowance Setter -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Step 02</p>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Pocket Money Pool</h2>
+</div>
+<span class="material-symbols-outlined text-primary text-2xl">account_balance_wallet</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Monthly incoming inflow from guardians, stipends, or freelance gigs.</p>
+<div class="bg-surface-container-low p-space-md rounded-xl space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="total-allowance-input">Target Net Inflow</label>
+<div class="flex items-center gap-2 bg-surface-container-lowest px-space-md py-2 rounded-lg shadow-sm">
+<span class="font-currency-display text-2xl text-on-surface-variant font-bold">₹</span>
+<input class="w-full font-currency-display text-2xl font-bold bg-transparent text-on-surface focus:outline-none" id="total-allowance-input" oninput="updateAllowance(this.value)" step="500" type="number" value="12000"/>
+<span class="font-label-md text-label-md text-on-surface-variant">/mo</span>
+</div>
+</div>
+<!-- Quick Increment Buttons -->
+<div class="flex items-center gap-2">
+<button class="flex-1 py-1.5 bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-label-md text-label-md transition-colors" onclick="adjustAllowance(8000)" type="button">₹8,000</button>
+<button class="flex-1 py-1.5 bg-primary-fixed text-on-primary-fixed-variant hover:bg-primary-fixed-dim rounded-lg font-label-md text-label-md transition-colors font-bold" onclick="adjustAllowance(12000)" type="button">₹12,000</button>
+<button class="flex-1 py-1.5 bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg font-label-md text-label-md transition-colors" onclick="adjustAllowance(16000)" type="button">₹16,000</button>
+</div>
+<!-- Live Balance Status Badge -->
+<div class="p-space-md rounded-xl bg-secondary-container/40 text-on-secondary-container transition-all flex items-start gap-2.5" id="allocation-status-chip">
+<span class="material-symbols-outlined text-secondary text-xl shrink-0 mt-0.5">verified</span>
+<div>
+<p class="font-label-md text-label-md font-bold text-secondary">Balanced &amp; Safe (100%)</p>
+<p class="font-body-sm text-body-sm text-on-secondary-container">Allocated ₹<span id="label-allocated">12,000</span> of ₹<span id="label-total">12,000</span> • <span class="font-semibold" id="label-remaining">₹0 Unassigned</span></p>
+</div>
+</div>
+</div>
+<!-- Campus Wisdom Micro-card -->
+<div class="bg-surface-container-high p-space-md rounded-xl flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-xl">savings</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface font-semibold">Roomie UPI Split Rule</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Allocating Birthday fund prevents end-of-month panic treats.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Step 3 - Interactive 6-Category Smart Allocation -->
+<div class="lg:col-span-8 space-y-space-lg">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm space-y-space-lg">
+<!-- Section Heading + Smart Helpers -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pb-space-sm">
+<div>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-wider">Step 03 • Granular Control</p>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">6 Core Student Allocations</h2>
+</div>
+<!-- Quick Helper Actions -->
+<div class="flex flex-wrap items-center gap-2">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors flex items-center gap-1.5" onclick="applyPreset('hostel')" type="button">
+<span class="material-symbols-outlined text-sm text-secondary">auto_fix_high</span>
+                Hostel Preset
+              </button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors flex items-center gap-1.5" onclick="applyPreset('balanced')" type="button">
+<span class="material-symbols-outlined text-sm text-primary">pie_chart</span>
+                60/20/20 Rule
+              </button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-colors" onclick="applyPreset('reset')" title="Reset" type="button">
+<span class="material-symbols-outlined text-sm">restart_alt</span>
+</button>
+</div>
+</div>
+<!-- Dynamic Visual Allocation Bar (Segmented Donut-in-a-Bar) -->
+<div class="space-y-space-xs p-space-md bg-surface-container-low rounded-xl">
+<div class="flex justify-between items-center text-label-md font-label-md text-on-surface-variant">
+<span>Category Portfolio Spread</span>
+<span id="split-percentage-label">100% of ₹12,000 Assigned</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container-highest overflow-hidden flex shadow-inner">
+<div class="h-full bg-primary transition-all duration-300" id="bar-food" style="width: 37.5%;" title="Food &amp; Night Canteen"></div>
+<div class="h-full bg-secondary transition-all duration-300" id="bar-weekends" style="width: 16.66%;" title="Weekends &amp; Leisure"></div>
+<div class="h-full bg-secondary-container transition-all duration-300" id="bar-transport" style="width: 12.5%;" title="Transport"></div>
+<div class="h-full bg-primary-fixed-dim transition-all duration-300" id="bar-clothing" style="width: 12.5%;" title="Clothing"></div>
+<div class="h-full bg-tertiary-fixed-dim transition-all duration-300" id="bar-birthday" style="width: 12.5%;" title="Birthday Treats Fund"></div>
+<div class="h-full bg-surface-variant transition-all duration-300" id="bar-stationery" style="width: 8.34%;" title="Stationery &amp; Prints"></div>
+</div>
+<!-- Mini Legend Bar -->
+<div class="flex flex-wrap items-center gap-x-4 gap-y-1 pt-1 font-body-sm text-body-sm text-on-surface-variant">
+<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span>Food</span>
+<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>Weekends</span>
+<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>Transit</span>
+<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary-fixed-dim"></span>Clothing</span>
+<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim"></span>Birthday Fund</span>
+<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-surface-variant"></span>Stationery</span>
+</div>
+</div>
+<!-- The 6 Category Rows -->
+<div class="space-y-space-md" id="category-sliders-container">
+<!-- Category 1: Food & Mess Treats -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-sm hover:shadow-sm transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">restaurant</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-sm font-semibold text-on-surface">3. Food &amp; Night Canteen</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mess extras, midnight Maggi, coffee, Swiggy/Zomato drops</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-currency-display text-lg font-bold text-primary">₹<span id="val-food">4,500</span></span>
+<span class="font-label-md text-xs text-on-surface-variant block"><span id="pct-food">37.5</span>%</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('food', -250)" type="button">-</button>
+<input class="w-full accent-primary cursor-pointer" id="slider-food" max="8000" min="1000" oninput="onSliderMove('food', this.value)" step="250" type="range" value="4500"/>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('food', 250)" type="button">+</button>
+</div>
+</div>
+<!-- Category 2: Weekends & Outings -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-sm hover:shadow-sm transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary text-on-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">movie</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-sm font-semibold text-on-surface">5. Weekends &amp; Chill</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Cinema tickets, campus day-trips, arcade, casual hangout splits</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-currency-display text-lg font-bold text-secondary">₹<span id="val-weekends">2,000</span></span>
+<span class="font-label-md text-xs text-on-surface-variant block"><span id="pct-weekends">16.7</span>%</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('weekends', -250)" type="button">-</button>
+<input class="w-full accent-secondary cursor-pointer" id="slider-weekends" max="6000" min="500" oninput="onSliderMove('weekends', this.value)" step="250" type="range" value="2000"/>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('weekends', 250)" type="button">+</button>
+</div>
+</div>
+<!-- Category 3: Transportation -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-sm hover:shadow-sm transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">commute</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-sm font-semibold text-on-surface">1. Transportation</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Metro SmartCard, Rapido/Auto pool, weekend railway/bus trips</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-currency-display text-lg font-bold text-on-secondary-container">₹<span id="val-transport">1,500</span></span>
+<span class="font-label-md text-xs text-on-surface-variant block"><span id="pct-transport">12.5</span>%</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('transport', -250)" type="button">-</button>
+<input class="w-full accent-secondary cursor-pointer" id="slider-transport" max="5000" min="0" oninput="onSliderMove('transport', this.value)" step="250" type="range" value="1500"/>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('transport', 250)" type="button">+</button>
+</div>
+</div>
+<!-- Category 4: Clothing & Fest Fit -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-sm hover:shadow-sm transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">apparel</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-sm font-semibold text-on-surface">2. Clothing &amp; Campus Fest Wear</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Seasonal wardrobe thrift, department t-shirts, festive formals</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-currency-display text-lg font-bold text-primary">₹<span id="val-clothing">1,500</span></span>
+<span class="font-label-md text-xs text-on-surface-variant block"><span id="pct-clothing">12.5</span>%</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('clothing', -250)" type="button">-</button>
+<input class="w-full accent-primary cursor-pointer" id="slider-clothing" max="5000" min="0" oninput="onSliderMove('clothing', this.value)" step="250" type="range" value="1500"/>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('clothing', 250)" type="button">+</button>
+</div>
+</div>
+<!-- Category 5: Birthday Month Fund -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-sm hover:shadow-sm transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">cake</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-sm text-sm font-semibold text-on-surface">6. Birthday Treats &amp; Giving</h3>
+<span class="bg-tertiary-container text-on-tertiary-container font-label-md text-[10px] px-1.5 py-0.5 rounded-full font-bold">SMART BUFFER</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Hostel birthday bash splits, gifts for friends, cake surprises</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-currency-display text-lg font-bold text-tertiary">₹<span id="val-birthday">1,500</span></span>
+<span class="font-label-md text-xs text-on-surface-variant block"><span id="pct-birthday">12.5</span>%</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('birthday', -250)" type="button">-</button>
+<input class="w-full accent-tertiary cursor-pointer" id="slider-birthday" max="4000" min="0" oninput="onSliderMove('birthday', this.value)" step="250" type="range" value="1500"/>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('birthday', 250)" type="button">+</button>
+</div>
+</div>
+<!-- Category 6: Stationery & Lab Prints -->
+<div class="p-space-md bg-surface-container-low rounded-xl space-y-space-sm hover:shadow-sm transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container-highest text-on-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">print</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-sm font-semibold text-on-surface">4. Stationery &amp; Academic Tools</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Photocopy shop runs, lab record binding, pens, architecture sheets</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-currency-display text-lg font-bold text-on-surface">₹<span id="val-stationery">1,000</span></span>
+<span class="font-label-md text-xs text-on-surface-variant block"><span id="pct-stationery">8.3</span>%</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('stationery', -250)" type="button">-</button>
+<input class="w-full accent-primary cursor-pointer" id="slider-stationery" max="3000" min="0" oninput="onSliderMove('stationery', this.value)" step="250" type="range" value="1000"/>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-bold flex items-center justify-center transition-colors" onclick="adjustCat('stationery', 250)" type="button">+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Action Deck -->
+<div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">security</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">All balances editable on the 1st of every month.</p>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<button class="flex-1 sm:flex-none px-space-md py-3 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-lg text-label-lg transition-colors text-center" onclick="window.location.hash='#monthly-budget-setup'" type="button">
+                Back
+              </button>
+<button class="flex-1 sm:flex-none px-space-xl py-3 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg transition-all shadow-[0_4px_14px_rgba(79,70,229,0.35)] flex items-center justify-center gap-2" id="btn-submit" onclick="saveAndProceed()" type="button">
+<span>Save &amp; Continue to Dashboard</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Real-time Verification Feedback Banner -->
+<div class="hidden p-space-md bg-secondary-container text-on-secondary-container rounded-xl shadow-lg flex items-center justify-between transition-all animate-bounce" id="toast-banner">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-2xl text-secondary">check_circle</span>
+<div>
+<p class="font-headline-sm text-sm font-semibold">Budget Initialized Successfully!</p>
+<p class="font-body-sm text-body-sm text-on-secondary-container">Redirecting to Rohan's Karakoram Hostel Live Dashboard...</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-lg cursor-pointer" onclick="this.parentElement.classList.add('hidden')">close</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // State Engine
+  const budgetState = {
+    mode: 'hosteler',
+    totalAllowance: 12000,
+    categories: {
+      food: 4500,
+      weekends: 2000,
+      transport: 1500,
+      clothing: 1500,
+      birthday: 1500,
+      stationery: 1000
+    }
+  };
+
+  function formatRupee(val) {
+    return Number(val).toLocaleString('en-IN');
+  }
+
+  function recalculate() {
+    const totalAssigned = Object.values(budgetState.categories).reduce((acc, curr) => acc + curr, 0);
+    const remaining = budgetState.totalAllowance - totalAssigned;
+
+    document.getElementById('label-total').innerText = formatRupee(budgetState.totalAllowance);
+    document.getElementById('label-allocated').innerText = formatRupee(totalAssigned);
+    
+    // Status text & colors
+    const statusChip = document.getElementById('allocation-status-chip');
+    const remainingLabel = document.getElementById('label-remaining');
+    const submitBtn = document.getElementById('btn-submit');
+
+    if (remaining === 0) {
+      remainingLabel.innerText = "₹0 Balanced Perfectly!";
+      statusChip.className = "p-space-md rounded-xl bg-secondary-container/50 text-on-secondary-container transition-all flex items-start gap-2.5";
+      submitBtn.classList.remove('opacity-50', 'pointer-events-none');
+    } else if (remaining > 0) {
+      remainingLabel.innerText = "₹" + formatRupee(remaining) + " Unallocated";
+      statusChip.className = "p-space-md rounded-xl bg-tertiary-fixed text-on-tertiary-fixed transition-all flex items-start gap-2.5";
+      submitBtn.classList.remove('opacity-50', 'pointer-events-none');
+    } else {
+      remainingLabel.innerText = "Over-budget by ₹" + formatRupee(Math.abs(remaining));
+      statusChip.className = "p-space-md rounded-xl bg-error-container text-on-error-container transition-all flex items-start gap-2.5";
+      submitBtn.classList.add('opacity-50', 'pointer-events-none');
+    }
+
+    // Refresh Category rows & bar widths
+    for (const [key, value] of Object.entries(budgetState.categories)) {
+      const valElem = document.getElementById('val-' + key);
+      const pctElem = document.getElementById('pct-' + key);
+      const sliderElem = document.getElementById('slider-' + key);
+      const barElem = document.getElementById('bar-' + key);
+
+      if (valElem) valElem.innerText = formatRupee(value);
+      if (sliderElem) sliderElem.value = value;
+      
+      const pct = budgetState.totalAllowance > 0 
+        ? ((value / budgetState.totalAllowance) * 100).toFixed(1) 
+        : 0;
+
+      if (pctElem) pctElem.innerText = pct;
+      if (barElem) barElem.style.width = pct + '%';
+    }
+
+    const assignedPercent = budgetState.totalAllowance > 0
+      ? ((totalAssigned / budgetState.totalAllowance) * 100).toFixed(0)
+      : 0;
+    document.getElementById('split-percentage-label').innerText = `${assignedPercent}% of ₹${formatRupee(budgetState.totalAllowance)} Assigned`;
+  }
+
+  function onSliderMove(category, value) {
+    budgetState.categories[category] = parseInt(value, 10) || 0;
+    recalculate();
+  }
+
+  function adjustCat(category, delta) {
+    const current = budgetState.categories[category] || 0;
+    const updated = Math.max(0, current + delta);
+    budgetState.categories[category] = updated;
+    recalculate();
+  }
+
+  function updateAllowance(val) {
+    const numeric = parseInt(val, 10);
+    budgetState.totalAllowance = isNaN(numeric) || numeric < 0 ? 0 : numeric;
+    recalculate();
+  }
+
+  function adjustAllowance(val) {
+    document.getElementById('total-allowance-input').value = val;
+    updateAllowance(val);
+  }
+
+  function setMode(mode) {
+    budgetState.mode = mode;
+    const btnHosteler = document.getElementById('btn-mode-hosteler');
+    const btnDayScholar = document.getElementById('btn-mode-dayscholar');
+
+    if (mode === 'hosteler') {
+      btnHosteler.className = "w-full text-left p-space-md rounded-xl bg-surface-container-high transition-all flex items-start gap-3 relative shadow-sm";
+      btnDayScholar.className = "w-full text-left p-space-md rounded-xl bg-surface-container-low transition-all hover:bg-surface-container flex items-start gap-3";
+      
+      // Hostel presets
+      applyPreset('hostel');
+    } else {
+      btnDayScholar.className = "w-full text-left p-space-md rounded-xl bg-surface-container-high transition-all flex items-start gap-3 relative shadow-sm";
+      btnHosteler.className = "w-full text-left p-space-md rounded-xl bg-surface-container-low transition-all hover:bg-surface-container flex items-start gap-3";
+      
+      // Commuter presets
+      budgetState.categories = {
+        transport: 3500,
+        food: 3000,
+        weekends: 2000,
+        clothing: 1500,
+        stationery: 1000,
+        birthday: 1000
+      };
+      recalculate();
+    }
+  }
+
+  function applyPreset(presetName) {
+    if (presetName === 'hostel') {
+      budgetState.categories = {
+        food: 4500,
+        weekends: 2000,
+        transport: 1500,
+        clothing: 1500,
+        birthday: 1500,
+        stationery: 1000
+      };
+    } else if (presetName === 'balanced') {
+      const base = budgetState.totalAllowance;
+      budgetState.categories = {
+        food: Math.round((base * 0.35) / 100) * 100,
+        weekends: Math.round((base * 0.20) / 100) * 100,
+        transport: Math.round((base * 0.15) / 100) * 100,
+        clothing: Math.round((base * 0.10) / 100) * 100,
+        birthday: Math.round((base * 0.10) / 100) * 100,
+        stationery: Math.round((base * 0.10) / 100) * 100
+      };
+    } else if (presetName === 'reset') {
+      const split = Math.floor(budgetState.totalAllowance / 6 / 100) * 100;
+      budgetState.categories = {
+        food: split,
+        weekends: split,
+        transport: split,
+        clothing: split,
+        birthday: split,
+        stationery: split
+      };
+    }
+    recalculate();
+  }
+
+  function saveAndProceed() {
+    const toast = document.getElementById('toast-banner');
+    toast.classList.remove('hidden');
+    setTimeout(() => {
+      window.location.hash = '#dashboard';
+    }, 1400);
+  }
+
+  // Initialize
+  recalculate();
+</script></main><footer class="w-full bg-surface-container-lowest shadow-[0_-1px_6px_rgba(0,0,0,0.03)] mt-space-xl"><div class="max-w-7xl mx-auto px-gutter lg:px-gutter-desktop py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-secondary text-xl">lightbulb</span><p class="font-body-sm text-body-sm text-on-surface"><span class="font-label-md text-label-md text-secondary">Campus Tip:</span> Split mess rebates with roommates before the 10th of every month to preserve UPI buffer.</p></div><div class="flex items-center gap-space-md"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2024 CampusPulse FinTech. Designed for Student Agency.</p></div></div></footer></body></html>

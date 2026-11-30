@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse",
+  "description": "Student financial engine for Indian college hostelers and day scholars to plan monthly allowances, calibrate 6 core budget categories, and track daily campus expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
