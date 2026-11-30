@@ -1,11 +1,14 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
-import path from 'path';
-import {defineConfig} from 'vite';
+import { fileURLToPath, URL } from 'url';
+import { defineConfig } from 'vite';
+
+const rootDir = fileURLToPath(new URL('.', import.meta.url));
 
 export default defineConfig(() => {
   return {
+    base: '/Campus-Pulse/',
     plugins: [
       react(),
       tailwindcss(),
@@ -19,18 +22,18 @@ export default defineConfig(() => {
           if (error) {
             return;
           }
-          const distDir = path.resolve(__dirname, 'dist');
-          const srcAssets = path.resolve(__dirname, 'src/assets');
-          const distAssets = path.resolve(distDir, 'src/assets');
+          const distDir = fileURLToPath(new URL('./dist', import.meta.url));
+          const srcAssets = fileURLToPath(new URL('./src/assets', import.meta.url));
+          const distAssets = fileURLToPath(new URL('./dist/src/assets', import.meta.url));
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+            fs.cpSync(srcAssets, distAssets, { recursive: true, force: true });
           }
         },
       },
     ],
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': rootDir,
       },
     },
     server: {
